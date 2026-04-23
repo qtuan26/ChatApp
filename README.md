@@ -35,7 +35,7 @@ ChatZalo Realtime là một ứng dụng nhắn tin thời gian thực được 
 #### Backend:
 1. Clone repository:
    ```sh
-   git clone https://github.com/DinhVanKhanh-HCMC/ChatAppRealTime-Project.git
+   git clone https://github.com/qtuan26/ChatApp.git
    cd ChatAppRealTime-Project/Backend
    ```
 2. Cấu hình **application.properties**
